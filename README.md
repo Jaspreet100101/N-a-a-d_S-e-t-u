@@ -76,3 +76,22 @@ Apps with existing streams may need to select the devices manually or restart th
 `bash tests/run-link-test.sh` (from archive root, when no daemon is using UDP 5000) runs real libopus + UDP loopback tests: ring wrap, code rejection, handshake, decoded stereo/mono media, microphone demand, disconnect and reconnect. Local audio unit tests can still be run via CTest and `bash android/tests/run-host-tests.sh`.
 
 Creation-environment validation: shared network tests passed against installed libopus runtime using temporary ABI declarations because development headers were unavailable. The actual Linux and Android builds use official Opus headers. Kotlin standalone JNI interface/validation compiled; full Android SDK/NDK and PipeWire development libraries were not available, so the complete daemon/APK were not compiled here. Hardware and network tests are the next acceptance step.
+
+
+
+
+
+
+
+
+
+
+
+## ADDITION ___
+
+cmake --build build --parallel
+
+./build/naad-setu
+
+./build/naad-setu --set-password
+
